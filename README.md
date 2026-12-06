@@ -1,2 +1,1 @@
-# hello
-Hi, I'm Niknik Thalorix — crypto &amp; testnet bounty hunter.
+Hi, I'm Niknik Thalorix. Crypto & testnet bounty hunter — honest, kind, full of energy, hard work every day, exploring new chains and testnets. Follow along for testnet journeys, airdrop hunts, and honest notes from the chain. Let's build, test, and learn together.
